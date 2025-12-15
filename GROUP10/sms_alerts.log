@@ -1,0 +1,541 @@
+2025-12-05 14:39:06 - Noise: 2000dB - Provider: Semaphore
+2025-12-05 14:43:08 - Noise: 2000dB - Provider: Semaphore
+2025-12-05 15:33:10 - Noise: 2000dB - Sent to: 63919513474
+2025-12-05 17:10:23 - Noise: 2000dB - Sending to: 09976017360 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 12:10:23 AM
+2025-12-05 17:10:38 - API Response Code: 0 - Body: 
+2025-12-05 17:11:44 - Noise: 2000dB - Sending to: 09976017360 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 12:11:44 AM
+2025-12-05 17:11:59 - API Response Code: 0 - Body: 
+2025-12-05 17:31:02 - Noise: 85dB - Sending to: 63919513474 - Msg: TEST SMS - Noise Monitoring System
+2025-12-05 17:31:03 - HTTP Code: 200 - Error:  - Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-cAJcQE","message_status_link":"https://sms.iprogtech.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iSms-cAJcQE","message_status_request_mode":"GET","sms_rate":1.0}
+2025-12-05 17:31:06 - Noise: 85dB - Sending to: 63919513474 - Msg: TEST SMS - Noise Monitoring System
+2025-12-05 17:31:06 - HTTP Code: 200 - Error:  - Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-pFOqKh","message_status_link":"https://sms.iprogtech.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iSms-pFOqKh","message_status_request_mode":"GET","sms_rate":1.0}
+2025-12-05 17:31:17 - Noise: 85dB - Sending to: 63919513474 - Msg: TEST SMS - Noise Monitoring System
+2025-12-05 17:31:17 - Noise: 85dB - Sending to: 63919513474 - Msg: TEST SMS - Noise Monitoring System
+2025-12-05 17:31:18 - HTTP Code: 200 - Error:  - Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-U0Sz7z","message_status_link":"https://sms.iprogtech.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iSms-U0Sz7z","message_status_request_mode":"GET","sms_rate":1.0}
+2025-12-05 17:31:18 - HTTP Code: 200 - Error:  - Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-pTQogA","message_status_link":"https://sms.iprogtech.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iSms-pTQogA","message_status_request_mode":"GET","sms_rate":1.0}
+2025-12-05 17:31:39 - Noise: 85dB - Sending to: 63919513474 - Msg: TEST SMS - Noise Monitoring System
+2025-12-05 17:31:40 - HTTP Code: 200 - Error:  - Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-05 17:31:43 - Noise: 85dB - Sending to: 63919513474 - Msg: TEST SMS - Noise Monitoring System
+2025-12-05 17:31:44 - HTTP Code: 200 - Error:  - Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-05 17:31:49 - Noise: 85dB - Sending to: 63919513474 - Msg: TEST SMS - Noise Monitoring System
+2025-12-05 17:31:50 - HTTP Code: 200 - Error:  - Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-05 17:37:33 - Noise: 85dB - Sending to: 09949677824 - Msg: tite
+2025-12-05 17:37:34 - HTTP Code: 200 - Error:  - Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-05 17:41:46 - Noise: 85dB - Sending to: 09949677824 - Msg: tite
+2025-12-05 17:41:47 - API Response Code: 200 - Body: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-05 17:56:41 - Noise: 2000dB - Sending to: 09976017360 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 12:56:41 AM
+2025-12-05 17:56:42 - API Response Code: 200 - Body: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-05 17:58:09 - Noise: 2000dB - Sending to: 09976017360 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 12:58:09 AM
+2025-12-05 17:58:10 - API Response Code: 200 - Body: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-05 17:58:53 - Noise: 2000dB - Sending to: 09976017360 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 12:58:53 AM
+2025-12-05 17:59:08 - API Response Code: 0 - Body: 
+2025-12-05 18:00:47 - Noise: 2000dB - Sending to: 09919513474 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 1:00:47 AM
+2025-12-05 18:00:47 - API Response Code: 200 - Body: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-05 18:08:10 - Noise: 2000dB - Sending to: 09919513474 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 1:08:09 AM
+2025-12-05 18:08:25 - HTTP Code: 0 - Error: Connection timed out after 15003 milliseconds - Response: 
+2025-12-05 18:10:55 - Noise: 2000dB - Sending to: 09919513474 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 1:10:55 AM
+2025-12-05 18:11:10 - HTTP Code: 0 - Error: Connection timed out after 15016 milliseconds - Response: 
+2025-12-05 18:13:25 - Noise: 2000dB - Sending to: 09919513474 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 1:13:25 AM
+2025-12-05 18:13:26 - HTTP Code: 200 - Error:  - Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-05 18:15:24 - Noise: 2000dB - Sending to: 09919513474 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 1:15:24 AM
+2025-12-05 18:15:39 - HTTP Code: 0 - Error: Connection timed out after 15014 milliseconds - Response: 
+2025-12-05 18:16:18 - Noise: 2000dB - Sending to: 09919513474 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 1:16:18 AM
+2025-12-05 18:16:19 - HTTP Code: 200 - Error:  - Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-05 18:26:02 - Noise: 2000dB - Sending to: 639919513474 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 1:26:02 AM
+2025-12-05 18:26:03 - HTTP Code: 200 - Error:  - Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-05 18:26:31 - Noise: 2000dB - Sending to: +639919513474 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 1:26:31 AM
+2025-12-05 18:26:46 - HTTP Code: 0 - Error: Connection timed out after 15015 milliseconds - Response: 
+2025-12-05 18:27:03 - Noise: 2000dB - Sending to: +639919513474 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 1:27:02 AM
+2025-12-05 18:27:18 - HTTP Code: 0 - Error: Connection timed out after 15013 milliseconds - Response: 
+2025-12-05 18:27:41 - Noise: 2000dB - Sending to: +639919513474 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 1:27:41 AM
+2025-12-05 18:27:56 - HTTP Code: 0 - Error: Connection timed out after 15016 milliseconds - Response: 
+2025-12-05 18:28:59 - Noise: 2000dB - Sending to: 09948136097 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 1:28:59 AM
+2025-12-05 18:29:14 - HTTP Code: 0 - Error: Connection timed out after 15015 milliseconds - Response: 
+2025-12-05 18:29:46 - Noise: 2000dB - Sending to: 09948136097 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 1:29:46 AM
+2025-12-05 18:30:01 - HTTP Code: 0 - Error: Connection timed out after 15003 milliseconds - Response: 
+2025-12-05 18:30:28 - Noise: 2000dB - Sending to: 639948136097 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 1:30:28 AM
+2025-12-05 18:30:36 - HTTP Code: 200 - Error:  - Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-05 18:34:35 - Noise: 2000dB - Sending to: 639948136097 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 1:34:35 AM
+2025-12-05 18:34:50 - HTTP Code: 0 - Error: Connection timed out after 15004 milliseconds - Response: 
+2025-12-05 18:40:46 - Noise: 85dB - Sending to: 639948136097 - Msg: TEST SMS - ALERT LOUD NOISE IS BEING DETECTED
+2025-12-05 18:40:49 - Noise: 85dB - Sending to: 639948136097 - Msg: TEST SMS - ALERT LOUD NOISE IS BEING DETECTED
+2025-12-05 18:41:01 - HTTP Code: 0 - Error: Connection timed out after 15004 milliseconds - Response: 
+2025-12-05 18:41:04 - HTTP Code: 0 - Error: Connection timed out after 15003 milliseconds - Response: 
+2025-12-05 18:44:03 - Noise: 85dB - Sending to: 639948136097 - Msg: TEST SMS - Noise Monitoring System
+2025-12-05 18:44:18 - HTTP Code: 0 - Error: Connection timed out after 15001 milliseconds - Response: 
+2025-12-05 18:45:10 - Noise: 2000dB - Sending to: 639948136097 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 1:45:10 AM
+2025-12-05 18:45:11 - HTTP Code: 200 - Error:  - Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-05 18:47:26 - Noise: 85dB - Sending to: 639948136097 - Msg: TEST SMS - Noise Monitoring System
+2025-12-05 18:47:27 - HTTP Code: 200 - Error:  - Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-05 18:47:27 - Noise: 85dB - Sending to: 639948136097 - Msg: TEST SMS - Noise Monitoring System
+2025-12-05 18:47:28 - HTTP Code: 200 - Error:  - Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-05 18:48:12 - Noise: 2000dB - Sending to: 639948136097 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 1:48:12 AM
+2025-12-05 18:48:13 - HTTP Code: 200 - Error:  - Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-05 18:48:56 - Noise: 2000dB - Sending to: 639948136097 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 1:48:56 AM
+2025-12-05 18:48:56 - HTTP Code: 200 - Error:  - Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-05 18:56:21 - Noise: 2000dB - Sending to: 639948136097 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 1:56:21 AM
+2025-12-05 18:56:22 - Noise: 2000dB - Sending to: 639948136097 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 1:56:22 AM
+2025-12-05 18:56:36 - HTTP Code: 0 - Error: Connection timed out after 15013 milliseconds - Response: 
+2025-12-05 18:56:37 - HTTP Code: 0 - Error: Connection timed out after 15012 milliseconds - Response: 
+2025-12-05 18:59:48 - Noise: 2000dB - Sending to: 639948136097 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 1:59:48 AM
+2025-12-05 18:59:48 - HTTP Code: 200 - Error:  - Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-05 19:09:32 - Noise: 2000dB - Sending to: 639948136097 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 2:09:32 AM
+2025-12-05 19:09:47 - HTTP Code: 0 - Error: Connection timed out after 15015 milliseconds - Response: 
+2025-12-05 19:12:09 - Noise: 2000dB - Sending to: 639948136097 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 2:12:09 AM
+2025-12-05 19:12:09 - HTTP Code: 200 - Error:  - Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-05 19:12:32 - Noise: 2000dB - Sending to: 639948136097 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 2:12:32 AM
+2025-12-05 19:12:47 - HTTP Code: 0 - Error: Connection timed out after 15006 milliseconds - Response: 
+2025-12-05 19:14:19 - Noise: 2000dB - Sending to: 639948136097 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 2:14:19 AM
+2025-12-05 19:14:34 - HTTP Code: 0 - Error: Connection timed out after 15008 milliseconds - Response: 
+2025-12-05 19:18:07 - Noise: 2000dB - Sending to: 639948136097 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 2:18:06 AM
+2025-12-05 19:18:07 - HTTP Code: 200 - Error:  - Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-05 19:20:47 - Noise: 2000dB - Sending to: 639948136097 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 2:20:47 AM
+2025-12-05 19:21:02 - HTTP Code: 0 - Error: Connection timed out after 15015 milliseconds - Response: 
+2025-12-05 19:26:10 - Noise: 2000dB - Sending to: 639948136097 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 2:26:10 AM
+2025-12-05 19:26:12 - HTTP Code: 200 - Error:  - Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-05 19:34:03 - Noise: 2000dB - Sending to: 639948136097 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 2:34:03 AM
+2025-12-05 19:34:18 - HTTP Code: 0 - Error: Connection timed out after 15008 milliseconds - Response: 
+2025-12-05 19:48:56 - Noise: 2000dB - Sending to: 639948136097 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 2:48:56 AM
+2025-12-05 19:48:57 - HTTP Code: 200 - Error:  - Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-05 20:13:02 - Noise: 2000dB - Sending to: 639948136097 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 3:13:02 AM
+2025-12-05 20:13:17 - HTTP Code: 0 - Error: Connection timed out after 15015 milliseconds - Response: 
+2025-12-05 20:27:47 - Noise: 2000dB - Sending to: 639948136097 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 3:27:47 AM
+2025-12-05 20:28:02 - HTTP Code: 0 - Error: Connection timed out after 15008 milliseconds - Response: 
+2025-12-05 20:28:51 - Noise: 2000dB - Sending to: 639948136097 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 3:28:51 AM
+2025-12-05 20:28:52 - HTTP Code: 200 - Error:  - Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-05 20:32:23 - Noise: 2000dB - Sending to: 639948136097 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 3:32:23 AM
+2025-12-05 20:32:38 - HTTP Code: 0 - Error: Connection timed out after 15007 milliseconds - Response: 
+2025-12-05 20:34:28 - Noise: 2000dB - Sending to: 639948136097 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 3:34:28 AM
+2025-12-05 20:34:29 - HTTP Code: 200 - Error:  - Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-05 20:36:55 - Noise: 2000dB - Sending to: 639948136097 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 3:36:55 AM
+2025-12-05 20:37:10 - HTTP Code: 0 - Error: Connection timed out after 15017 milliseconds - Response: 
+2025-12-05 20:45:56 - Noise: 2000dB - Sending to: 639948136097 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 3:45:56 AM
+2025-12-05 20:46:11 - HTTP Code: 0 - Error: Connection timed out after 15006 milliseconds - Response: 
+2025-12-05 20:47:42 - Noise: 2000dB - Sending to: 639948136097 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 3:47:42 AM
+2025-12-05 20:47:57 - HTTP Code: 0 - Error: Connection timed out after 15005 milliseconds - Response: 
+2025-12-05 20:48:31 - Noise: 2000dB - Sending to: 639948136097 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 3:48:31 AM
+2025-12-05 20:48:46 - HTTP Code: 0 - Error: Connection timed out after 15005 milliseconds - Response: 
+2025-12-05 21:13:09 - Noise: 2000dB - Sending to: 639948136097 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 4:13:09 AM
+2025-12-05 21:13:10 - HTTP Code: 200 - Error:  - Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-RCkRJX","message_status_link":"https://sms.iprogtech.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iSms-RCkRJX","message_status_request_mode":"GET","sms_rate":1.0}
+2025-12-05 21:19:13 - Noise: 2000dB - Sending to: 639948136097 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 4:19:13 AM
+2025-12-05 21:19:14 - HTTP Code: 200 - Error:  - Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-90z3hd","message_status_link":"https://sms.iprogtech.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iSms-90z3hd","message_status_request_mode":"GET","sms_rate":1.0}
+2025-12-05 21:26:46 - Noise: 2000dB - Sending to: 639948136097 - Msg: ALERT: Loud noise detected for 10 seconds at 12/6/2025, 4:26:46 AM
+2025-12-05 21:26:47 - HTTP Code: 200 - Error:  - Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-ibTl7h","message_status_link":"https://sms.iprogtech.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iSms-ibTl7h","message_status_request_mode":"GET","sms_rate":1.0}
+2025-12-05 21:30:13 - Noise: 2000dB - Sending to: 639948136097 - Msg: LOUD NOISE DETECTED at Unknown
+2025-12-05 21:30:14 - HTTP Code: 200 - Error:  - Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-HzHEwE","message_status_link":"https://sms.iprogtech.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iSms-HzHEwE","message_status_request_mode":"GET","sms_rate":1.0}
+2025-12-05 21:37:33 - Noise: 2000dB - Sending to: 639948136097 - Msg: LOUD NOISE DETECTED at Unknown
+2025-12-05 21:37:34 - HTTP Code: 200 - Error:  - Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-KlUD0r","message_status_link":"https://sms.iprogtech.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iSms-KlUD0r","message_status_request_mode":"GET","sms_rate":1.0}
+2025-12-05 21:39:47 - Noise: 2000dB - Sending to: 639948136097 - Msg: LOUD NOISE DETECTED at Unknown
+2025-12-05 21:39:47 - HTTP Code: 200 - Error:  - Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-3oSFHZ","message_status_link":"https://sms.iprogtech.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iSms-3oSFHZ","message_status_request_mode":"GET","sms_rate":1.0}
+2025-12-05 21:42:47 - Noise: 2000dB - Sending to: 639948136097 - Msg: LOUD NOISE DETECTED at 
+            BAHAY TAE          
+2025-12-05 21:42:48 - HTTP Code: 200 - Error:  - Response: {"status":500,"message":["Your input contains inappropriate language."]}
+2025-12-05 22:04:49 - Noise: 2000dB - Sending to: 639948136097 - Msg: LOUD NOISE DETECTED at 
+            BAHAY TAE          
+2025-12-05 22:04:51 - HTTP Code: 200 - Error:  - Response: {"status":500,"message":["Your input contains inappropriate language."]}
+2025-12-05 22:33:16 - Noise: 2000dB - Sending to: 639948136097 - Msg: LOUD NOISE DETECTED at 
+            BAHAY TAE          
+2025-12-05 22:33:17 - HTTP Code: 200 - Error:  - Response: {"status":500,"message":["Your input contains inappropriate language."]}
+2025-12-05 22:37:29 - Noise: 2000dB - Sending to: 639948136097 - Msg: LOUD NOISE DETECTED at 
+            playground          
+2025-12-05 22:37:30 - HTTP Code: 200 - Error:  - Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-1KZIqj","message_status_link":"https://sms.iprogtech.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iSms-1KZIqj","message_status_request_mode":"GET","sms_rate":1.0}
+2025-12-05 22:39:41 - Noise: 2000dB - Sending to: 639948136097 - Msg: LOUD NOISE DETECTED at No Zone Selected
+2025-12-05 22:39:41 - HTTP Code: 200 - Error:  - Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-hAYHiK","message_status_link":"https://sms.iprogtech.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iSms-hAYHiK","message_status_request_mode":"GET","sms_rate":1.0}
+2025-12-05 22:41:04 - Noise: 2000dB - Sending to: 639948136097 - Msg: LOUD NOISE DETECTED at No Zone Selected
+2025-12-05 22:41:04 - HTTP Code: 200 - Error:  - Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-8GoVYw","message_status_link":"https://sms.iprogtech.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iSms-8GoVYw","message_status_request_mode":"GET","sms_rate":1.0}
+2025-12-05 22:43:04 - Noise: 2000dB - Sending to: 639948136097 - Msg: LOUD NOISE DETECTED at 
+            BAHAY TAE          
+2025-12-05 22:43:05 - HTTP Code: 200 - Error:  - Response: {"status":500,"message":["Your input contains inappropriate language."]}
+2025-12-07 10:37:51 - Noise: 2000dB - Sending to: 639948136097 - Msg: LOUD NOISE DETECTED at No Zone Selected
+2025-12-07 10:37:52 - HTTP Code: 200 - Error:  - Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-TNjs1G","message_status_link":"https://sms.iprogtech.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iSms-TNjs1G","message_status_request_mode":"GET","sms_rate":1.0}
+2025-12-07 11:04:46 - Noise: 2000dB - Sending to: 639948136097 - Msg: LOUD NOISE DETECTED at No Zone Selected
+2025-12-07 11:04:47 - HTTP Code: 200 - Error:  - Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-Bdm4fm","message_status_link":"https://sms.iprogtech.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iSms-Bdm4fm","message_status_request_mode":"GET","sms_rate":1.0}
+2025-12-07 11:51:13 - Noise: 2000dB - Sending to: 639948136097 - Msg: LOUD NOISE DETECTED at No Zone Selected
+2025-12-07 11:51:13 - HTTP Code: 200 - Error:  - Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-IP7PID","message_status_link":"https://sms.iprogtech.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iSms-IP7PID","message_status_request_mode":"GET","sms_rate":1.0}
+2025-12-07 16:36:23 [TEST] - Sending to: +639948136097 - Msg: loud noise - HTTP Code: 200
+2025-12-11 11:05:39 - DIRECT TEST - Phone: +63949677824 - Token: c2cd365b17... - HTTP: 200
+2025-12-11 11:06:14 - DIRECT TEST - Phone: +63948136097 - Token: c2cd365b17... - HTTP: 200
+2025-12-11 11:07:23 - DIRECT TEST - Phone: +63948136097 - Token: c2cd365b17... - HTTP: 200
+2025-12-11 11:07:47 - DIRECT TEST - Phone: +63948136097 - Token: c2cd365b17... - HTTP: 200
+2025-12-11 11:07:49 - DIRECT TEST - Phone: +63948136097 - Token: c2cd365b17... - HTTP: 200
+2025-12-12 01:37:54 - Noise: 90dB - Sending to: +639948136097 - Msg: ✅ Token verification test - SMS working!
+2025-12-12 01:37:55 - HTTP Code: 200 - Error:  - Response: {"status":500,"message":["Message looks suspicious (phishing detected: unicode_lookalike, account_verify)"]}
+2025-12-12 01:37:55 - Noise: 90dB - Sending to: +639948136097 - Msg: ✅ Token verification test - SMS working!
+2025-12-12 01:37:55 - HTTP Code: 200 - Error:  - Response: {"status":500,"message":["Message looks suspicious (phishing detected: unicode_lookalike, account_verify)"]}
+2025-12-12 01:39:58 - Noise: 90dB - Sending to: +639948136097 - Msg: Noise monitoring system test SMS.
+2025-12-12 01:39:59 - HTTP Code: 200 - Error:  - Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-yQXBWJ","message_status_link":"https://sms.iprogtech.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iSms-yQXBWJ","message_status_request_mode":"GET","sms_rate":1.0}
+2025-12-12 01:41:20 - Noise: 90dB - Sending to: +639948136097 - Msg: Noise monitoring system test SMS.
+2025-12-12 01:41:21 - HTTP Code: 200 - Error:  - Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-qFd7G3","message_status_link":"https://sms.iprogtech.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iSms-qFd7G3","message_status_request_mode":"GET","sms_rate":1.0}
+2025-12-12 01:45:17 - Noise: 90dB - Sending to: +639948136097 - Msg: Noise monitoring system test SMS.
+2025-12-12 01:45:18 - HTTP Code: 200 - Error:  - Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-lVqVN3","message_status_link":"https://sms.iprogtech.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iSms-lVqVN3","message_status_request_mode":"GET","sms_rate":1.0}
+2025-12-12 01:47:19 - Safe test SMS to 639949677824 - HTTP 200 - Curl Error:  - Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 01:47:23 - Safe test SMS to 639949677824 - HTTP 200 - Curl Error:  - Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 01:48:54 - Noise: 90dB - Sending to: +639948136097 - Msg: ✅ Test SMS from verify_token.php
+2025-12-12 01:48:54 - HTTP Code: 200 - Error:  - Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-Q2QeLT","message_status_link":"https://sms.iprogtech.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iSms-Q2QeLT","message_status_request_mode":"GET","sms_rate":1.0}
+2025-12-12 01:48:56 - Noise: 90dB - Sending to: +639948136097 - Msg: ✅ Test SMS from verify_token.php
+2025-12-12 01:48:56 - HTTP Code: 200 - Error:  - Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-yWNILr","message_status_link":"https://sms.iprogtech.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iSms-yWNILr","message_status_request_mode":"GET","sms_rate":1.0}
+2025-12-12 01:48:56 - Noise: 90dB - Sending to: +639948136097 - Msg: ✅ Test SMS from verify_token.php
+2025-12-12 01:48:57 - HTTP Code: 200 - Error:  - Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-7rpIPo","message_status_link":"https://sms.iprogtech.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iSms-7rpIPo","message_status_request_mode":"GET","sms_rate":1.0}
+2025-12-12 02:00:46 - Noise: 90dB - Sending to: +639948136097 - Msg: Noise monitoring system test SMS.
+2025-12-12 02:00:47 - HTTP Code: 200 - Error:  - Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-JnRRL4","message_status_link":"https://sms.iprogtech.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iSms-JnRRL4","message_status_request_mode":"GET","sms_rate":1.0}
+2025-12-12 02:10:45 | Sending to: 9949677824 | Message: ✅ Test SMS from verify_token.php | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 02:12:02 - Noise: 90dB - Sending to: +639948136097 - Msg: Noise monitoring system test SMS.
+2025-12-12 02:12:03 - HTTP Code: 200 - Error:  - Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-kS92YQ","message_status_link":"https://sms.iprogtech.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iSms-kS92YQ","message_status_request_mode":"GET","sms_rate":1.0}
+2025-12-12 02:12:03 | Sending to: 639949677824 | HTTP Code: 200 | cURL Error:  | Response: {"status":"sent","provider":"iprogsms_v1","phone":"+639948136097","http_code":200,"message":"SMS sent successfully","timestamp":"2025-12-12 02:12:03"}
+2025-12-12 02:12:20 - Noise: 90dB - Sending to: +639948136097 - Msg: Noise monitoring system test SMS.
+2025-12-12 02:12:21 - HTTP Code: 200 - Error:  - Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-W5hMKF","message_status_link":"https://sms.iprogtech.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iSms-W5hMKF","message_status_request_mode":"GET","sms_rate":1.0}
+2025-12-12 02:12:21 | Sending to: 639949677824 | HTTP Code: 200 | cURL Error:  | Response: {"status":"sent","provider":"iprogsms_v1","phone":"+639948136097","http_code":200,"message":"SMS sent successfully","timestamp":"2025-12-12 02:12:21"}
+2025-12-12 03:40:56 - Noise: 90dB - Sending to: +639948136097 - Msg: Noise monitoring system test SMS.
+2025-12-12 03:40:57 - HTTP Code: 200 - Error:  - Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-pi3YYO","message_status_link":"https://sms.iprogtech.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iSms-pi3YYO","message_status_request_mode":"GET","sms_rate":1.0}
+2025-12-12 03:40:57 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: {"status":"sent","provider":"iprogsms_v1","phone":"+639948136097","http_code":200,"message":"SMS sent successfully","timestamp":"2025-12-12 03:40:57"}
+2025-12-12 04:51:10 - Noise: 90dB - Sending to: +639948136097 - Msg: Noise monitoring system test SMS.
+2025-12-12 04:51:11 - HTTP Code: 200 - Error:  - Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-3htODQ","message_status_link":"https://sms.iprogtech.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iSms-3htODQ","message_status_request_mode":"GET","sms_rate":1.0}
+2025-12-12 04:51:11 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: {"status":"sent","provider":"iprogsms_v1","phone":"+639948136097","http_code":200,"message":"SMS sent successfully","timestamp":"2025-12-12 04:51:11"}
+2025-12-12 04:51:45 - Noise: 90dB - Sending to: +639948136097 - Msg: Noise monitoring system test SMS.
+2025-12-12 04:51:46 - HTTP Code: 200 - Error:  - Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-UgBwlO","message_status_link":"https://sms.iprogtech.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iSms-UgBwlO","message_status_request_mode":"GET","sms_rate":1.0}
+2025-12-12 04:51:46 | Sending to: 639949677824 | HTTP Code: 200 | cURL Error:  | Response: {"status":"sent","provider":"iprogsms_v1","phone":"+639948136097","http_code":200,"message":"SMS sent successfully","timestamp":"2025-12-12 04:51:46"}
+2025-12-12 04:52:03 - Noise: 90dB - Sending to: +639948136097 - Msg: Noise monitoring system test SMS.
+2025-12-12 04:52:04 - HTTP Code: 200 - Error:  - Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-jqAZsI","message_status_link":"https://sms.iprogtech.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iSms-jqAZsI","message_status_request_mode":"GET","sms_rate":1.0}
+2025-12-12 04:52:04 | Sending to: 639055228699 | HTTP Code: 200 | cURL Error:  | Response: {"status":"sent","provider":"iprogsms_v1","phone":"+639948136097","http_code":200,"message":"SMS sent successfully","timestamp":"2025-12-12 04:52:04"}
+2025-12-12 05:00:05 | Sending to: 639055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:00:05 | Sending to: 639055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:00:05 | Sending to: 639055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:00:05 | Sending to: 639055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:00:05 | Sending to: 639055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:00:05 | Sending to: 639055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:00:05 | Sending to: 639055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:00:05 | Sending to: 639055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:00:07 | Sending to: 639055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:00:07 | Sending to: 639055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:00:07 | Sending to: 639055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:00:07 | Sending to: 639055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:00:07 | Sending to: 639055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:00:07 | Sending to: 639055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:00:07 | Sending to: 639055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:00:07 | Sending to: 639055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:01:14 | Sending to: 639055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:01:14 | Sending to: 639055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:01:14 | Sending to: 639055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:01:14 | Sending to: 639055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:01:14 | Sending to: 639055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:01:14 | Sending to: 639055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:01:14 | Sending to: 639055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:01:14 | Sending to: 639055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:01:25 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:01:25 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:01:25 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:01:25 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:01:25 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:01:25 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:01:25 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:01:25 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: <br />
+<b>Fatal error</b>:  Uncaught Error: Call to undefined function getSMSSettings() in C:\xampp\htdocs\GROUP10\send_sms_alert_new.php:59
+Stack trace:
+#0 {main}
+  thrown in <b>C:\xampp\htdocs\GROUP
+2025-12-12 05:03:01 | Sending to: 639948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:01 | Sending to:  | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:02 | Sending to: 9943989283 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:02 | Sending to: 99496775114 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:03 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:04 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:04 | Sending to: 9949677824 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:05 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:05 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: [{"phone":"639948136097","status":500,"message":"Invalid api token or no load balance"},{"phone":"","status":500,"message":"Invalid api token or no load balance"},{"phone":"9943989283","status":500,"m
+2025-12-12 05:03:05 | Sending to: 639948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:06 | Sending to:  | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:07 | Sending to: 9943989283 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:07 | Sending to: 99496775114 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:08 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:09 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:09 | Sending to: 9949677824 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:10 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:10 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: [{"phone":"639948136097","status":500,"message":"Invalid api token or no load balance"},{"phone":"","status":500,"message":"Invalid api token or no load balance"},{"phone":"9943989283","status":500,"m
+2025-12-12 05:03:11 | Sending to: 639948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:11 | Sending to:  | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:12 | Sending to: 9943989283 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:13 | Sending to: 99496775114 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:13 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:14 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:14 | Sending to: 9949677824 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:15 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:15 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: [{"phone":"639948136097","status":500,"message":"Invalid api token or no load balance"},{"phone":"","status":500,"message":"Invalid api token or no load balance"},{"phone":"9943989283","status":500,"m
+2025-12-12 05:03:16 | Sending to: 639948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:16 | Sending to:  | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:17 | Sending to: 9943989283 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:18 | Sending to: 99496775114 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:18 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:19 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:19 | Sending to: 9949677824 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:20 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:20 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: [{"phone":"639948136097","status":500,"message":"Invalid api token or no load balance"},{"phone":"","status":500,"message":"Invalid api token or no load balance"},{"phone":"9943989283","status":500,"m
+2025-12-12 05:03:20 | Sending to: 639948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:21 | Sending to:  | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:22 | Sending to: 9943989283 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:22 | Sending to: 99496775114 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:23 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:24 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:24 | Sending to: 9949677824 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:25 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:25 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: [{"phone":"639948136097","status":500,"message":"Invalid api token or no load balance"},{"phone":"","status":500,"message":"Invalid api token or no load balance"},{"phone":"9943989283","status":500,"m
+2025-12-12 05:03:26 | Sending to: 639948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:26 | Sending to:  | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:27 | Sending to: 9943989283 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:27 | Sending to: 99496775114 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:28 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:28 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:29 | Sending to: 9949677824 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:30 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:30 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: [{"phone":"639948136097","status":500,"message":"Invalid api token or no load balance"},{"phone":"","status":500,"message":"Invalid api token or no load balance"},{"phone":"9943989283","status":500,"m
+2025-12-12 05:03:30 | Sending to: 639948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:31 | Sending to:  | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:31 | Sending to: 9943989283 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:32 | Sending to: 99496775114 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:33 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:33 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:34 | Sending to: 9949677824 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:35 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:35 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: [{"phone":"639948136097","status":500,"message":"Invalid api token or no load balance"},{"phone":"","status":500,"message":"Invalid api token or no load balance"},{"phone":"9943989283","status":500,"m
+2025-12-12 05:03:35 | Sending to: 639948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:36 | Sending to:  | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:36 | Sending to: 9943989283 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:37 | Sending to: 99496775114 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:37 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:38 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:39 | Sending to: 9949677824 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:39 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:03:39 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: [{"phone":"639948136097","status":500,"message":"Invalid api token or no load balance"},{"phone":"","status":500,"message":"Invalid api token or no load balance"},{"phone":"9943989283","status":500,"m
+2025-12-12 05:05:28 | Sending to: 639948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:29 | Sending to:  | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:29 | Sending to: 9943989283 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:30 | Sending to: 99496775114 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:30 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:31 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:32 | Sending to: 9949677824 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:32 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:32 | Sending to: 09949677824 | HTTP Code: 200 | cURL Error:  | Response: [{"phone":"639948136097","status":500,"message":"Invalid api token or no load balance"},{"phone":"","status":500,"message":"Invalid api token or no load balance"},{"phone":"9943989283","status":500,"m
+2025-12-12 05:05:33 | Sending to: 639948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:34 | Sending to:  | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:34 | Sending to: 9943989283 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:35 | Sending to: 99496775114 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:35 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:36 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:37 | Sending to: 9949677824 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:37 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:37 | Sending to: 09949677824 | HTTP Code: 200 | cURL Error:  | Response: [{"phone":"639948136097","status":500,"message":"Invalid api token or no load balance"},{"phone":"","status":500,"message":"Invalid api token or no load balance"},{"phone":"9943989283","status":500,"m
+2025-12-12 05:05:38 | Sending to: 639948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:38 | Sending to:  | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:39 | Sending to: 9943989283 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:40 | Sending to: 99496775114 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:40 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:41 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:41 | Sending to: 9949677824 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:42 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:42 | Sending to: 09949677824 | HTTP Code: 200 | cURL Error:  | Response: [{"phone":"639948136097","status":500,"message":"Invalid api token or no load balance"},{"phone":"","status":500,"message":"Invalid api token or no load balance"},{"phone":"9943989283","status":500,"m
+2025-12-12 05:05:42 | Sending to: 639948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:43 | Sending to:  | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:44 | Sending to: 9943989283 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:44 | Sending to: 99496775114 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:45 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:45 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:46 | Sending to: 9949677824 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:46 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:46 | Sending to: 09949677824 | HTTP Code: 200 | cURL Error:  | Response: [{"phone":"639948136097","status":500,"message":"Invalid api token or no load balance"},{"phone":"","status":500,"message":"Invalid api token or no load balance"},{"phone":"9943989283","status":500,"m
+2025-12-12 05:05:47 | Sending to: 639948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:48 | Sending to:  | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:48 | Sending to: 9943989283 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:49 | Sending to: 99496775114 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:49 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:50 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:50 | Sending to: 9949677824 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:51 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:51 | Sending to: 09949677824 | HTTP Code: 200 | cURL Error:  | Response: [{"phone":"639948136097","status":500,"message":"Invalid api token or no load balance"},{"phone":"","status":500,"message":"Invalid api token or no load balance"},{"phone":"9943989283","status":500,"m
+2025-12-12 05:05:52 | Sending to: 639948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:52 | Sending to:  | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:53 | Sending to: 9943989283 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:53 | Sending to: 99496775114 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:54 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:54 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:55 | Sending to: 9949677824 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:56 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:56 | Sending to: 09949677824 | HTTP Code: 200 | cURL Error:  | Response: [{"phone":"639948136097","status":500,"message":"Invalid api token or no load balance"},{"phone":"","status":500,"message":"Invalid api token or no load balance"},{"phone":"9943989283","status":500,"m
+2025-12-12 05:05:56 | Sending to: 639948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:57 | Sending to:  | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:57 | Sending to: 9943989283 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:58 | Sending to: 99496775114 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:58 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:05:59 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:06:00 | Sending to: 9949677824 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:06:00 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:06:00 | Sending to: 09949677824 | HTTP Code: 200 | cURL Error:  | Response: [{"phone":"639948136097","status":500,"message":"Invalid api token or no load balance"},{"phone":"","status":500,"message":"Invalid api token or no load balance"},{"phone":"9943989283","status":500,"m
+2025-12-12 05:06:01 | Sending to: 639948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:06:01 | Sending to:  | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:06:02 | Sending to: 9943989283 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:06:03 | Sending to: 99496775114 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:06:03 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:06:04 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:06:04 | Sending to: 9949677824 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:06:05 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-12 05:06:05 | Sending to: 09949677824 | HTTP Code: 200 | cURL Error:  | Response: [{"phone":"639948136097","status":500,"message":"Invalid api token or no load balance"},{"phone":"","status":500,"message":"Invalid api token or no load balance"},{"phone":"9943989283","status":500,"m
+2025-12-13 07:08:43 | Sending to: 639948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-13 07:08:44 | Sending to:  | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-13 07:08:45 | Sending to: 9943989283 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-13 07:08:47 | Sending to: 99496775114 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-13 07:08:48 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-13 07:08:49 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-13 07:08:50 | Sending to: 9949677824 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-13 07:08:51 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-13 07:31:41 | Sending to: 639948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-13 07:31:43 | Sending to:  | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-13 07:31:44 | Sending to: 9943989283 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-13 07:31:45 | Sending to: 99496775114 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-13 07:31:46 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-13 07:31:48 | Sending to: 9948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-13 07:31:49 | Sending to: 9949677824 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-13 07:31:50 | Sending to: 09055228699 | HTTP Code: 200 | cURL Error:  | Response: {"status":500,"message":"Invalid api token or no load balance"}
+2025-12-13 08:12:29 | SKIP recipient: missing config or disabled | Phone: 639948136097
+2025-12-13 08:12:29 | SKIP recipient: missing config or disabled | Phone: 
+2025-12-13 08:12:29 | SKIP recipient: missing config or disabled | Phone: 9943989283
+2025-12-13 08:12:29 | SKIP recipient: missing config or disabled | Phone: 99496775114
+2025-12-13 08:12:29 | SKIP recipient: missing config or disabled | Phone: 9948136097
+2025-12-13 08:12:29 | SKIP recipient: missing config or disabled | Phone: 9948136097
+2025-12-13 08:12:29 | SKIP recipient: missing config or disabled | Phone: 9949677824
+2025-12-13 08:12:29 | SKIP recipient: missing config or disabled | Phone: 09055228699
+2025-12-13 08:13:30 | SKIP recipient: missing config or disabled | Phone: 639948136097
+2025-12-13 08:13:30 | SKIP recipient: missing config or disabled | Phone: 
+2025-12-13 08:13:30 | SKIP recipient: missing config or disabled | Phone: 9943989283
+2025-12-13 08:13:30 | SKIP recipient: missing config or disabled | Phone: 99496775114
+2025-12-13 08:13:30 | SKIP recipient: missing config or disabled | Phone: 9948136097
+2025-12-13 08:13:30 | SKIP recipient: missing config or disabled | Phone: 9948136097
+2025-12-13 08:13:30 | SKIP recipient: missing config or disabled | Phone: 9949677824
+2025-12-13 08:13:30 | SKIP recipient: missing config or disabled | Phone: 09055228699
+2025-12-13 08:59:28 | Noise: 100dB | Sending to: 639948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-ibIIWS","message_status_link":"https://sms.iprogtech.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=i
+2025-12-13 10:15:38 | Noise: 100dB | Sending to: 639948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-PADKUw","message_status_link":"https://sms.iprogtech.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=i
+2025-12-13 14:44:14 | Noise: 100dB | Sending to: 639948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-gHpKXK","message_status_link":"https://www.iprogsms.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iS
+2025-12-13 14:58:51 | Noise: 100dB | Sending to: 639948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-TyjnYj","message_status_link":"https://www.iprogsms.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iS
+2025-12-14 07:48:22 | Noise: 100dB | Sending to: 639948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-T3HQfD","message_status_link":"https://www.iprogsms.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iS
+2025-12-14 11:01:50 | Noise: 100dB | Sending to: 639948136097 | HTTP Code: 200 | cURL Error:  | Response: {"status":200,"message":"SMS successfully queued for delivery.","message_id":"iSms-o9axQl","message_status_link":"https://www.iprogsms.com/api/v1/sms_messages/status?api_token=12345\u0026message_id=iS

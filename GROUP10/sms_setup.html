@@ -1,0 +1,141 @@
+<?php
+/**
+ * Quick SMS Setup Checklist
+ */
+?>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SMS Setup Checklist</title>
+    <style>
+        body { font-family: Arial; background: #f5f5f5; padding: 20px; }
+        .checklist { max-width: 600px; margin: 50px auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h1 { color: #0fa47f; margin-top: 0; }
+        .checkbox-group { margin: 15px 0; padding: 15px; border-left: 4px solid #0fa47f; background: #f9f9f9; border-radius: 4px; }
+        .checkbox-group input { margin-right: 10px; }
+        .checkbox-group label { display: inline-block; margin-bottom: 0; cursor: pointer; }
+        .link { color: #0fa47f; text-decoration: none; font-weight: bold; }
+        .link:hover { text-decoration: underline; }
+        .step { background: #d4edda; padding: 15px; margin: 15px 0; border-radius: 4px; border-left: 4px solid #28a745; }
+        .warning { background: #fff3cd; padding: 15px; margin: 15px 0; border-radius: 4px; border-left: 4px solid #ffc107; }
+    </style>
+</head>
+<body>
+
+<div class="checklist">
+    <h1>📱 SMS Setup Checklist</h1>
+    
+    <div class="warning">
+        ⚠️ <strong>Most Common Problem:</strong><br>
+        Invalid or expired API token OR account has no SMS balance
+    </div>
+
+    <h2>For Admin (System Owner)</h2>
+    
+    <div class="checkbox-group">
+        <input type="checkbox" id="step1">
+        <label for="step1">
+            <strong>Step 1:</strong> Get API Token from iProGtech<br>
+            Visit: <a href="https://sms.iprogtech.com" target="_blank" class="link">sms.iprogtech.com</a>
+        </label>
+    </div>
+
+    <div class="checkbox-group">
+        <input type="checkbox" id="step2">
+        <label for="step2">
+            <strong>Step 2:</strong> Verify Account Has Load<br>
+            Check: Account Balance > 0 PHP
+        </label>
+    </div>
+
+    <div class="checkbox-group">
+        <input type="checkbox" id="step3">
+        <label for="step3">
+            <strong>Step 3:</strong> Go to Settings<br>
+            Click: <a href="alert_settings.php" class="link">Settings → SMS Alerts</a>
+        </label>
+    </div>
+
+    <div class="checkbox-group">
+        <input type="checkbox" id="step4">
+        <label for="step4">
+            <strong>Step 4:</strong> Paste API Token<br>
+            In field: "API Token"
+        </label>
+    </div>
+
+    <div class="checkbox-group">
+        <input type="checkbox" id="step5">
+        <label for="step5">
+            <strong>Step 5:</strong> Enter Your Phone<br>
+            Format: 09XXXXXXXXX or +639XXXXXXXXX
+        </label>
+    </div>
+
+    <div class="checkbox-group">
+        <input type="checkbox" id="step6">
+        <label for="step6">
+            <strong>Step 6:</strong> Enable SMS<br>
+            Check: "Enable SMS notifications"
+        </label>
+    </div>
+
+    <div class="checkbox-group">
+        <input type="checkbox" id="step7">
+        <label for="step7">
+            <strong>Step 7:</strong> Save Changes<br>
+            Click: "Save SMS"
+        </label>
+    </div>
+
+    <hr style="margin: 30px 0;">
+
+    <h2>For Users</h2>
+    
+    <div class="checkbox-group">
+        <input type="checkbox" id="step8">
+        <label for="step8">
+            <strong>Step 1:</strong> Go to Settings<br>
+            Click: <a href="alert_settings.php" class="link">Settings → Phone & Password</a>
+        </label>
+    </div>
+
+    <div class="checkbox-group">
+        <input type="checkbox" id="step9">
+        <label for="step9">
+            <strong>Step 2:</strong> Enter Your Phone<br>
+            Format: 09XXXXXXXXX or +639XXXXXXXXX
+        </label>
+    </div>
+
+    <div class="checkbox-group">
+        <input type="checkbox" id="step10">
+        <label for="step10">
+            <strong>Step 3:</strong> Save Settings<br>
+            Click: "Update Settings"
+        </label>
+    </div>
+
+    <hr style="margin: 30px 0;">
+
+    <h2>Test It</h2>
+    
+    <div class="step">
+        <strong>✅ Test SMS Sending:</strong><br>
+        <a href="test_sms_manual.php" class="link">Go to SMS Test Page →</a>
+    </div>
+
+    <div class="step">
+        <strong>🔍 Debug Issues:</strong><br>
+        <a href="sms_issues.php" class="link">Go to SMS Troubleshooting →</a>
+    </div>
+
+    <div class="step">
+        <strong>📊 Check Status:</strong><br>
+        <a href="sms_status.php" class="link">Go to SMS Status Page →</a>
+    </div>
+
+</div>
+
+</body>
+</html>
